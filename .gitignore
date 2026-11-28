@@ -1,0 +1,14 @@
+# Build & publish outputs (không đẩy lên Git, hãy đính kèm file .exe trong GitHub Releases)
+bin/
+obj/
+publish/
+release/
+
+# IDE & user files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
